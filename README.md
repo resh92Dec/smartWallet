@@ -1,6 +1,8 @@
 # Smart Wallet
 
-A backend application built using **Java** and **Spring Boot**.
+A backend application built using **Java** and **Spring Boot** to explore the development of a secure wallet system.
+
+The project is being developed incrementally, starting with user registration and gradually expanding into authentication, wallet management and transaction processing.
 
 ## Tech Stack
 
