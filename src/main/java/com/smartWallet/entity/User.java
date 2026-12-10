@@ -1,4 +1,4 @@
-package com.smartWallet.entitty;
+package com.smartWallet.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

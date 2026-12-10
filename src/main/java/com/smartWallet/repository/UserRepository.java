@@ -1,6 +1,6 @@
 package com.smartWallet.repository;
 
-import com.smartWallet.entitty.User;
+import com.smartWallet.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -2,12 +2,11 @@ package com.smartWallet.service;
 
 import com.smartWallet.dto.RegisterUserRequest;
 import com.smartWallet.dto.UserResponse;
-import com.smartWallet.entitty.User;
+import com.smartWallet.entity.User;
 import com.smartWallet.repository.UserRepository;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-import java.time.Instant;
 import java.time.LocalDateTime;
 
 @Service
