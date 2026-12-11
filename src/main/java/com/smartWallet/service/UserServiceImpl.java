@@ -3,6 +3,7 @@ package com.smartWallet.service;
 import com.smartWallet.dto.RegisterUserRequest;
 import com.smartWallet.dto.UserResponse;
 import com.smartWallet.entity.User;
+import com.smartWallet.exception.EmailAlreadyExistsException;
 import com.smartWallet.repository.UserRepository;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -29,7 +30,7 @@ public class UserServiceImpl implements UserService{
         user.setLastName(request.getLastName());
         if(userRepository.existsByEmail(request.getEmail()))
         {
-            throw  new RuntimeException("Email already registered");
+            throw  new EmailAlreadyExistsException("Email already registered");
         }
         user.setEmail(request.getEmail());
 
